@@ -1,11 +1,50 @@
-<!DOCTYPE HTML>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 
 <head>
-	<title>Aidan Holland</title>
 	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-	<a rel="me" href="https://infosec.exchange/@thehappydinoa">Mastodon</a>
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes" />
+	<title>Aidan Holland — Security Researcher &amp; Developer</title>
+	<meta name="description" content="Aidan Holland is a Senior Security Researcher at Censys, specializing in threat intelligence, malware analysis and Internet-wide security research." />
+	<link rel="canonical" href="https://thehappydinoa.dev/" />
+
+	<!-- Open Graph -->
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Aidan Holland — Security Researcher &amp; Developer" />
+	<meta property="og:description" content="Senior Security Researcher at Censys. Threat intelligence, malware analysis and Internet-wide security research." />
+	<meta property="og:url" content="https://thehappydinoa.dev/" />
+	<meta property="og:site_name" content="Aidan Holland" />
+
+	<!-- Twitter Card -->
+	<meta name="twitter:card" content="summary" />
+	<meta name="twitter:site" content="@thehappydinoa" />
+	<meta name="twitter:title" content="Aidan Holland — Security Researcher &amp; Developer" />
+	<meta name="twitter:description" content="Senior Security Researcher at Censys. Threat intelligence, malware analysis and Internet-wide security research." />
+
+	<!-- Mastodon verification -->
+	<link rel="me" href="https://infosec.exchange/@thehappydinoa" />
+
+	<!-- Structured Data -->
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "Person",
+		"name": "Aidan Holland",
+		"url": "https://thehappydinoa.dev",
+		"jobTitle": "Senior Security Researcher",
+		"worksFor": {
+			"@type": "Organization",
+			"name": "Censys"
+		},
+		"sameAs": [
+			"https://github.com/thehappydinoa",
+			"https://www.linkedin.com/in/aidandholland/",
+			"https://infosec.exchange/@thehappydinoa",
+			"https://twitter.com/thehappydinoa"
+		]
+	}
+	</script>
+
 	<link rel="stylesheet" href="assets/css/main.css" />
 	<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 </head>
@@ -14,35 +53,33 @@
 	<div id="wrapper">
 		<div id="bg"></div>
 		<div id="overlay"></div>
-		<div id="main">
+		<div id="main" role="main">
 
 			<!-- Header -->
 			<header id="header">
 				<h1>Aidan Holland</h1>
 				<p>Researcher &nbsp;&bull;&nbsp; Developer &nbsp;&bull;&nbsp; Collaborator</p>
-				<nav>
+				<nav aria-label="Social links">
 					<ul>
-						<li><a href="https://twitter.com/thehappydinoa" class="icon fa-twitter"><span class="label">Twitter</span></a></li>
-						<li><a href="https://github.com/thehappydinoa" class="icon fa-github"><span class="label">Github</span></a></li>
-						<li><a href="https://www.linkedin.com/in/aidandholland/" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
-						<li><a href="mailto:aidan@davisholland.com" class="icon fa-envelope-o"><span class="label">Email</span></a></li>
+						<li><a href="https://twitter.com/thehappydinoa" class="icon fa-twitter" aria-label="Twitter"><span class="label">Twitter</span></a></li>
+						<li><a href="https://github.com/thehappydinoa" class="icon fa-github" aria-label="GitHub"><span class="label">GitHub</span></a></li>
+						<li><a href="https://www.linkedin.com/in/aidandholland/" class="icon fa-linkedin" aria-label="LinkedIn"><span class="label">LinkedIn</span></a></li>
+						<li><a href="mailto:aidan@davisholland.com" class="icon fa-envelope-o" aria-label="Email"><span class="label">Email</span></a></li>
 					</ul>
 				</nav>
 			</header>
 
 			<!-- Footer -->
 			<footer id="footer">
-				<span class="copyright">&copy; Aidan Holland</span>
+				<span class="copyright">&copy; <span id="year"></span> Aidan Holland</span>
 			</footer>
 
 		</div>
 	</div>
 	<script>
+		document.getElementById('year').textContent = new Date().getFullYear();
 		window.onload = function() {
 			document.body.classList.remove('is-preload');
-		}
-		window.ontouchmove = function() {
-			return false;
 		}
 		window.onorientationchange = function() {
 			document.body.scrollTop = 0;
