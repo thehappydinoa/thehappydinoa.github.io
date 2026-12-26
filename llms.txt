@@ -11,4 +11,5 @@ Aidan Holland is a Senior Security Researcher at Censys, specializing in threat 
 - Website: https://thehappydinoa.dev
 - GitHub: https://github.com/thehappydinoa
 - LinkedIn: https://www.linkedin.com/in/aidandholland/
+- Twitter: https://twitter.com/thehappydinoa
 - Mastodon: https://infosec.exchange/@thehappydinoa
