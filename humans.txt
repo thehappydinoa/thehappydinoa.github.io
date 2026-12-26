@@ -4,6 +4,7 @@ Role: Senior Security Researcher
 Site: https://thehappydinoa.dev
 GitHub: https://github.com/thehappydinoa
 LinkedIn: https://www.linkedin.com/in/aidandholland/
+Twitter: https://twitter.com/thehappydinoa
 Mastodon: https://infosec.exchange/@thehappydinoa
 Location: United States
 
