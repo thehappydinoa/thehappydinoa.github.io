@@ -1,0 +1,14 @@
+/* TEAM */
+Name: Aidan Holland
+Role: Senior Security Researcher
+Site: https://thehappydinoa.dev
+GitHub: https://github.com/thehappydinoa
+LinkedIn: https://www.linkedin.com/in/aidandholland/
+Mastodon: https://infosec.exchange/@thehappydinoa
+Location: United States
+
+/* SITE */
+Last update: 2026-12-26
+Language: English
+Standards: HTML5, CSS3
+Software: GitHub Pages
